@@ -1,10 +1,13 @@
 # Branch management
 
-Currently there are two main development branches:
+This repository contains two applications which are distinguished by branches,
+[master](/msakuta/SketchCanvas/) and [dokuwiki](/msakuta/SketchCanvas/tree/dokuwiki).
+The common source is maintained in [lib](/msakuta/SketchCanvas/tree/lib) branch and
+merged to the application branches.
 
 * [master](/msakuta/SketchCanvas/)
 
-The main development branch.  It works with only browser's localStorage,
+The main development branch.  It works without server setup to some extent with the browser's localStorage,
 but works better (with uploading functionality) with PHP on the server side.
 
 If the server have Git installed, it can be configured to manage history of figures by Git.
