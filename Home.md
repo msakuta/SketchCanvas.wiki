@@ -23,6 +23,10 @@ while preventing mixing each other's sources.
 * [dokuwiki](/msakuta/SketchCanvas/tree/dokuwiki)
 
 A branch for developing a [DokuWiki](https://www.dokuwiki.org/) plugin.
+
+The main page for the plugin is here:
+https://www.dokuwiki.org/plugin:sketchcanvas
+
 The plugin is capable of embedding sketches into Wiki pages.
 It also incorporates in-place editor that can create or edit figures with the browser.
 You can clone this repository into lib/plugin/skcanvas directory of DokuWiki and
