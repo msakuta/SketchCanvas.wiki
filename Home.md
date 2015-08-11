@@ -11,7 +11,7 @@ If the server have Git installed, it can be configured to manage history of figu
 This functionality is enabled by editing conf/config.php which will be automatically generated
 when canvas.php is displayed for the first time.
 
-* [lib](/msakuta/SketchCanvas/tree/dokuwiki)
+* [lib](/msakuta/SketchCanvas/tree/lib)
 
 The minimal SketchCanvas library that is independent of application.
 This branch is created to share SketchCanvas.js between master and dokuwiki branches
