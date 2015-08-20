@@ -32,6 +32,13 @@ It also incorporates in-place editor that can create or edit figures with the br
 You can clone this repository into lib/plugin/skcanvas directory of DokuWiki and
 checkout dokuwiki branch to use this feature.
 
+* [mediawiki](/msakuta/SketchCanvas/tree/mediawiki)
+
+A branch for developing a [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) plugin.
+
+This branch is highly experimental and the progress is way behind DokuWiki plugin.
+Specifically, you can view the sketches but cannot edit them yet.
+
 * [gitb](/msakuta/SketchCanvas/tree/gitb) (deleted)
 
 It used to be the Git backend branch, but it's now merged to master thus deleted.
