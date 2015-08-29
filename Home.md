@@ -38,3 +38,15 @@ A branch for developing a [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) 
 
 This branch is highly experimental and the progress is way behind DokuWiki plugin.
 Specifically, you can view the sketches but cannot edit them yet.
+
+# Dependent libraries
+
+* [i18next](https://github.com/i18next/i18next) - used for translation
+* [js-yaml](https://github.com/nodeca/js-yaml) - used for serializing YAML documents
+* This project does not use jQuery.
+
+## About graphics
+
+There are very good HTML5 canvas graphics library, such as [EaselJS](https://github.com/CreateJS/EaselJS)
+or [pixi.js](https://github.com/pixijs/pixi.js), but this project does not use them.
+This project precede simplicity over functionality.
