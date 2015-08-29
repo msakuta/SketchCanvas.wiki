@@ -38,7 +38,3 @@ A branch for developing a [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) 
 
 This branch is highly experimental and the progress is way behind DokuWiki plugin.
 Specifically, you can view the sketches but cannot edit them yet.
-
-* [gitb](/msakuta/SketchCanvas/tree/gitb) (deleted)
-
-It used to be the Git backend branch, but it's now merged to master thus deleted.
